@@ -11,7 +11,7 @@ Initialize and start the local dev environment:
 
 `$ ./local-dev-init.sh`
 
-__Note__: you will be prompted for a password. Use your `sudo` / machine admin password here.
+You will be prompted for a password. Use your `sudo` / machine admin password here.
 
 You'll see something like the following eventually appear in your terminal:
 
@@ -22,6 +22,8 @@ web_1        | => Run `rails server -h` for more startup options
 ```
 
 Once the rails server has booted, open [http://localhost:3000/](http://localhost:3000/) in your browser. 
+
+There will be some additional docker containers that are created that won't be running that you can safely remove.  They will appear with names such as `mdl_search_web_run_a434f8e85cbc`.  
 
 ## Ingest Some Content
 
